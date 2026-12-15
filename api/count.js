@@ -45,7 +45,7 @@ async function handler(req, res) {
       .status(200)
       .json({
         count: result.rows[0].url_count,
-        runtime: `${runTime.toFixed(2)}ms`,
+        runtime: `${elapsedTime.toFixed(2)}ms`,
       });
   } catch (error) {
     console.error("Error querying database:", error);
